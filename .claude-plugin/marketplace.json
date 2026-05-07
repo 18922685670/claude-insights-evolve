@@ -1,0 +1,16 @@
+{
+    "name": "insights-evolve",
+    "description": "Claude Code marketplace for the insights-evolve plugin: every N sessions, run /insights → analyze → evolve your skills library, then deliver a single PDF report via your notifier of choice.",
+    "owner": {
+        "name": "claude-insights-evolve contributors",
+        "url": "https://github.com/"
+    },
+    "plugins": [
+        {
+            "name": "insights-evolve",
+            "description": "Self-improving Claude Code loop: insights -> analyze -> evolve skills -> single PDF. Pluggable notifier (local-only by default; examples for Feishu/Slack/Discord/email).",
+            "version": "1.0.0",
+            "source": "./plugins/insights-evolve/"
+        }
+    ]
+}

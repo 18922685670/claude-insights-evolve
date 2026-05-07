@@ -1,0 +1,23 @@
+# Local state (per-machine, not committed)
+state/
+public/
+rounds/
+*.log
+*.pdf
+*.tmp.html
+runs.jsonl
+counter
+running.lock
+
+# Secrets — every example notifier expects creds in ~/.config/insights-evolve/*.env
+# but if anyone copies them into the repo by accident, ignore them
+secrets.env
+*.secret
+*.token
+
+# Python / editor cruft
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,16 @@
+{
+    "description": "insights-evolve: count Stop events, every N (default 50) trigger the insights -> analyze -> evolve pipeline.",
+    "hooks": {
+        "Stop": [
+            {
+                "matcher": "",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/trigger.sh\""
+                    }
+                ]
+            }
+        ]
+    }
+}

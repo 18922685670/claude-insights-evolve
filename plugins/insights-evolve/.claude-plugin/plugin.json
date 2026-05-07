@@ -1,0 +1,9 @@
+{
+    "name": "insights-evolve",
+    "description": "Three-stage self-improvement loop for Claude Code. (1) Run /insights to get usage analytics. (2) Analyze the report with a headless claude into a structured summary. (3) Let a sandboxed headless claude mutate your ~/.claude/skills/ library based on the analysis. Final output: a single PDF, delivered via your notifier hook (local file by default; example notifiers for Feishu, Slack, Discord, email).",
+    "version": "1.0.0",
+    "author": {
+        "name": "claude-insights-evolve contributors"
+    },
+    "license": "MIT"
+}
